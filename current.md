@@ -1,22 +1,22 @@
-date: 11/28/2026
+date: 11/29/2026
 body:
-https://bible.alpha.org/en/classic/332/index.html - How to Be Inspired
+https://bible.alpha.org/en/classic/333/index.html - God's Perfect Timing
 -
 
 
-Proverbs 29:1–9
+Psalm 135:13–21
 
 ---- Devos ----
 -
 
 
-2 Peter 2:1–22
+2 Peter 3:1–18
 
 ---- Devos ----
 -
 
 
-Daniel 3:13–4:18
+Daniel 4:19–5:16
 
 ---- Devos ----
 -
