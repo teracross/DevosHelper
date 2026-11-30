@@ -1,22 +1,22 @@
-date: 11/29/2026
+date: 11/30/2026
 body:
-https://bible.alpha.org/en/classic/333/index.html - God's Perfect Timing
+https://bible.alpha.org/en/classic/334/index.html - Intimate Connection
 -
 
 
-Psalm 135:13–21
+Psalm 136:1–12
 
 ---- Devos ----
 -
 
 
-2 Peter 3:1–18
+1 John 1:1–2:11
 
 ---- Devos ----
 -
 
 
-Daniel 4:19–5:16
+Daniel 5:17–6:28
 
 ---- Devos ----
 -
