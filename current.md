@@ -1,22 +1,22 @@
-date: 11/30/2026
+date: 12/1/2026
 body:
-https://bible.alpha.org/en/classic/334/index.html - Intimate Connection
+https://bible.alpha.org/en/classic/335/index.html - How to Avoid Spiritual Infections
 -
 
 
-Psalm 136:1–12
+Psalm 136:13–26
 
 ---- Devos ----
 -
 
 
-1 John 1:1–2:11
+1 John 2:12–27
 
 ---- Devos ----
 -
 
 
-Daniel 5:17–6:28
+Daniel 7:1–8:14
 
 ---- Devos ----
 -
