@@ -1,22 +1,22 @@
-date: 12/2/2026
+date: 12/3/2026
 body:
-https://bible.alpha.org/en/classic/336/index.html - From Vision to Action*
+https://bible.alpha.org/en/classic/337/index.html - How to Be Confident
 -
 
 
-Proverbs 29:10–18
+Psalm 137:1–9
 
 ---- Devos ----
 -
 
 
-1 John 2:28–3:10
+1 John 3:11–4:6
 
 ---- Devos ----
 -
 
 
-Daniel 8:15–9:19
+Daniel 9:20–11:1
 
 ---- Devos ----
 -
