@@ -1,22 +1,22 @@
-date: 12/3/2026
+date: 12/4/2026
 body:
-https://bible.alpha.org/en/classic/337/index.html - How to Be Confident
+https://bible.alpha.org/en/classic/338/index.html - Four Keys to Overcoming Fear
 -
 
 
-Psalm 137:1–9
+Psalm 138:1–8
 
 ---- Devos ----
 -
 
 
-1 John 3:11–4:6
+1 John 4:7–21
 
 ---- Devos ----
 -
 
 
-Daniel 9:20–11:1
+Daniel 11:2–35
 
 ---- Devos ----
 -
