@@ -1,22 +1,22 @@
-date: 12/4/2026
+date: 12/5/2026
 body:
-https://bible.alpha.org/en/classic/338/index.html - Four Keys to Overcoming Fear
+https://bible.alpha.org/en/classic/339/index.html - God's Purpose for You
 -
 
 
-Psalm 138:1–8
+Psalm 139:1–10
 
 ---- Devos ----
 -
 
 
-1 John 4:7–21
+1 John 5:1–21
 
 ---- Devos ----
 -
 
 
-Daniel 11:2–35
+Daniel 11:36–12:13
 
 ---- Devos ----
 -
