@@ -1,22 +1,22 @@
-date: 12/5/2026
+date: 12/6/2026
 body:
-https://bible.alpha.org/en/classic/339/index.html - God's Purpose for You
+https://bible.alpha.org/en/classic/340/index.html - Find Your Balance
 -
 
 
-Psalm 139:1–10
+Proverbs 29:19–27
 
 ---- Devos ----
 -
 
 
-1 John 5:1–21
+2 John 1:1–13
 
 ---- Devos ----
 -
 
 
-Daniel 11:36–12:13
+Haggai 1:1–2:23
 
 ---- Devos ----
 -
