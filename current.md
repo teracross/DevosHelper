@@ -1,22 +1,22 @@
-date: 12/6/2026
+date: 12/7/2026
 body:
-https://bible.alpha.org/en/classic/340/index.html - Find Your Balance
+https://bible.alpha.org/en/classic/341/index.html - Is God Really in Control?
 -
 
 
-Proverbs 29:19–27
+Psalm 139:11–16
 
 ---- Devos ----
 -
 
 
-2 John 1:1–13
+3 John 1:1–14
 
 ---- Devos ----
 -
 
 
-Haggai 1:1–2:23
+Zechariah 1:1–4:14
 
 ---- Devos ----
 -
