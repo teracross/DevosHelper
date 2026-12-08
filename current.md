@@ -1,22 +1,22 @@
-date: 12/7/2026
+date: 12/8/2026
 body:
-https://bible.alpha.org/en/classic/341/index.html - Is God Really in Control?
+https://bible.alpha.org/en/classic/342/index.html - Desperate
 -
 
 
-Psalm 139:11–16
+Psalm 139:17–24
 
 ---- Devos ----
 -
 
 
-3 John 1:1–14
+Jude 1:1–25
 
 ---- Devos ----
 -
 
 
-Zechariah 1:1–4:14
+Zechariah 5:1–8:23
 
 ---- Devos ----
 -
