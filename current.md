@@ -1,22 +1,22 @@
-date: 12/8/2026
+date: 12/9/2026
 body:
-https://bible.alpha.org/en/classic/342/index.html - Desperate
+https://bible.alpha.org/en/classic/343/index.html - Unlocking Revelation
 -
 
 
-Psalm 139:17–24
+Psalm 140:1–5
 
 ---- Devos ----
 -
 
 
-Jude 1:1–25
+Revelation 1:1–20
 
 ---- Devos ----
 -
 
 
-Zechariah 5:1–8:23
+Zechariah 9:1–11:17
 
 ---- Devos ----
 -
