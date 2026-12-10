@@ -1,22 +1,22 @@
-date: 12/9/2026
+date: 12/10/2026
 body:
-https://bible.alpha.org/en/classic/343/index.html - Unlocking Revelation
+https://bible.alpha.org/en/classic/344/index.html - How to Find Jesus
 -
 
 
-Psalm 140:1–5
+Proverbs 30:1–10
 
 ---- Devos ----
 -
 
 
-Revelation 1:1–20
+Revelation 2:1–17
 
 ---- Devos ----
 -
 
 
-Zechariah 9:1–11:17
+Zechariah 12:1–14:21
 
 ---- Devos ----
 -
