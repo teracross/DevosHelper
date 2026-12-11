@@ -1,22 +1,22 @@
-date: 12/10/2026
+date: 12/11/2026
 body:
-https://bible.alpha.org/en/classic/344/index.html - How to Find Jesus
+https://bible.alpha.org/en/classic/345/index.html - How You Can Make a Difference
 -
 
 
-Proverbs 30:1–10
+Psalm 140:6–13
 
 ---- Devos ----
 -
 
 
-Revelation 2:1–17
+Revelation 2:18–3:6
 
 ---- Devos ----
 -
 
 
-Zechariah 12:1–14:21
+Esther 1:1–2:18
 
 ---- Devos ----
 -
