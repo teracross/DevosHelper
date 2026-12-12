@@ -1,22 +1,22 @@
-date: 12/11/2026
+date: 12/12/2026
 body:
-https://bible.alpha.org/en/classic/345/index.html - How You Can Make a Difference
+https://bible.alpha.org/en/classic/346/index.html - The Benefits of Being Rebuked
 -
 
 
-Psalm 140:6–13
+Psalm 141:1–10
 
 ---- Devos ----
 -
 
 
-Revelation 2:18–3:6
+Revelation 3:7–22
 
 ---- Devos ----
 -
 
 
-Esther 1:1–2:18
+Esther 2:19–5:14
 
 ---- Devos ----
 -
