@@ -1,22 +1,22 @@
-date: 12/12/2026
+date: 12/13/2026
 body:
-https://bible.alpha.org/en/classic/346/index.html - The Benefits of Being Rebuked
+https://bible.alpha.org/en/classic/347/index.html - How to Celebrate
 -
 
 
-Psalm 141:1–10
+Psalm 142:1–7
 
 ---- Devos ----
 -
 
 
-Revelation 3:7–22
+Revelation 4:1–11
 
 ---- Devos ----
 -
 
 
-Esther 2:19–5:14
+Esther 6:1–8:17
 
 ---- Devos ----
 -
