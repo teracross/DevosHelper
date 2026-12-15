@@ -1,22 +1,22 @@
-date: 12/14/2026
+date: 12/15/2026
 body:
-https://bible.alpha.org/en/classic/348/index.html - Doing Hard Things the Right Way
+https://bible.alpha.org/en/classic/349/index.html - What is Going on Behind the Scenes of History?
 -
 
 
-Proverbs 30:11–23
+Psalm 143:1–12
 
 ---- Devos ----
 -
 
 
-Revelation 5:1–14
+Revelation 6:1–17
 
 ---- Devos ----
 -
 
 
-Esther 9:1–10:3
+Malachi 1:1–2:16
 
 ---- Devos ----
 -
