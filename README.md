@@ -10,6 +10,8 @@ Apparently the Google Keep API is for Enterprise access only. So instead this ap
 1) ``` npm run build ```
 2) ``` npm run start ```
 
+Run `npm test` to build and check the page parser and output generation.
+
 ## Local Automation 
 Utilizing the [scripts/automation.sh](./scripts/automation.sh) bash script can sync latest devotional entry template [current.md](./current.md) from the GitHub repo and open it in VSCode. 
 

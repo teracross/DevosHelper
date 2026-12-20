@@ -23,7 +23,7 @@ jobs:
 
       - name: Generate Devos Template
         run: |
-          npm run build
+          npm test
           npm run start
 
       - name: Get current date in PDT

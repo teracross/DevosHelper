@@ -6,7 +6,8 @@
   },
   "scripts": {
     "build": "tsc",
-    "start": "node dist/fileReader.js"
+    "start": "node dist/fileReader.js",
+    "test": "npm run build && node --test"
   },
   "name": "devoshelper",
   "description": "Automated devotional helper tool for use with daily devotional from https://bible.alpha.org/ and Google Keep Notes",
