@@ -1,22 +1,22 @@
-date: 12/15/2026
+date: 12/20/2026
 body:
-https://bible.alpha.org/en/classic/349/index.html - What is Going on Behind the Scenes of History?
+https://bible.alpha.org/en/classic/354/index.html - Three Ways to Overcome Evil
 -
 
 
-Psalm 143:1–12
+Psalm 145:8–13a
 
 ---- Devos ----
 -
 
 
-Revelation 6:1–17
+Revelation 12:1–13:1
 
 ---- Devos ----
 -
 
 
-Malachi 1:1–2:16
+Ezra 6:1–7:10
 
 ---- Devos ----
 -
