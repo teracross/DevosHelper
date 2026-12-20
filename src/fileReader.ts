@@ -13,8 +13,18 @@ if (!response.ok) {
   throw new Error(`Failed to fetch ${websiteUrl}: HTTP ${response.status}`);
 }
 
-const html = await response.text();
-const date = `${today.month() + 1}/${today.date()}/${today.year()}`;
-const bodyText = formatDevotional(html, websiteUrl, date);
+let bodyText: string;
+try {
+  const html = await response.text();
+  if (!html.trim()) {
+    throw new Error("Response body is empty");
+  }
+  const date = `${today.month() + 1}/${today.date()}/${today.year()}`;
+  bodyText = formatDevotional(html, websiteUrl, date);
+} catch (error) {
+  const message = error instanceof Error ? error.message : String(error);
+  console.error(`Failed to parse devotional from ${websiteUrl}: ${message}`);
+  throw error;
+}
 fs.writeFileSync("output.txt", bodyText, "utf8");
 console.log("File written successfully");

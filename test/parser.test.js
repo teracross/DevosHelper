@@ -48,15 +48,19 @@ test("the command writes a template and fails without overwriting it on bad resp
     assert.match(output, /Example title/);
     assert.match(output, /Third 3:3/);
 
-    for (const response of [
-      "new Response('', { status: 500 })",
-      "new Response('<html></html>')",
-      "Promise.reject(new Error('network failure'))",
+    for (const { response, loggedError } of [
+      { response: "new Response('', { status: 500 })" },
+      { response: "new Response('')", loggedError: /Failed to parse devotional.*Response body is empty/ },
+      { response: "new Response('<html></html>')", loggedError: /Failed to parse devotional.*devotional title/ },
+      { response: "Promise.reject(new Error('network failure'))" },
     ]) {
       writeFileSync(join(dir, "output.txt"), "previous output");
       const failure = run(response);
       assert.notEqual(failure.status, 0);
       assert.equal(readFileSync(join(dir, "output.txt"), "utf8"), "previous output");
+      if (loggedError) {
+        assert.match(failure.stderr, loggedError);
+      }
     }
   } finally {
     rmSync(dir, { recursive: true, force: true });
