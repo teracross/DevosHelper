@@ -1,22 +1,22 @@
-date: 12/20/2026
+date: 12/21/2026
 body:
-https://bible.alpha.org/en/classic/354/index.html - Three Ways to Overcome Evil
+https://bible.alpha.org/en/classic/355/index.html - God's Hand is On You
 -
 
 
-Psalm 145:8–13a
+Psalm 145:13–21
 
 ---- Devos ----
 -
 
 
-Revelation 12:1–13:1
+Revelation 13:1–18
 
 ---- Devos ----
 -
 
 
-Ezra 6:1–7:10
+Ezra 7:11–8:14
 
 ---- Devos ----
 -
