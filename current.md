@@ -1,22 +1,22 @@
-date: 12/21/2026
+date: 12/22/2026
 body:
-https://bible.alpha.org/en/classic/355/index.html - God's Hand is On You
+https://bible.alpha.org/en/classic/356/index.html - Purity and Power
 -
 
 
-Psalm 145:13–21
+Proverbs 31:1–9
 
 ---- Devos ----
 -
 
 
-Revelation 13:1–18
+Revelation 14:1–13
 
 ---- Devos ----
 -
 
 
-Ezra 7:11–8:14
+Ezra 8:15–9:15
 
 ---- Devos ----
 -
