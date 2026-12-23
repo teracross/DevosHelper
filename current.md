@@ -1,22 +1,22 @@
-date: 12/22/2026
+date: 12/23/2026
 body:
-https://bible.alpha.org/en/classic/356/index.html - Purity and Power
+https://bible.alpha.org/en/classic/357/index.html - How to Live in Hope
 -
 
 
-Proverbs 31:1–9
+Psalm 146:1–10
 
 ---- Devos ----
 -
 
 
-Revelation 14:1–13
+Revelation 14:14–15:8
 
 ---- Devos ----
 -
 
 
-Ezra 8:15–9:15
+Ezra 10:1–44
 
 ---- Devos ----
 -
