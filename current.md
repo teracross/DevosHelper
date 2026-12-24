@@ -1,22 +1,22 @@
-date: 12/23/2026
+date: 12/24/2026
 body:
-https://bible.alpha.org/en/classic/357/index.html - How to Live in Hope
+https://bible.alpha.org/en/classic/358/index.html - Faith Looks Up
 -
 
 
-Psalm 146:1–10
+Psalm 147:1–11
 
 ---- Devos ----
 -
 
 
-Revelation 14:14–15:8
+Revelation 16:1–21
 
 ---- Devos ----
 -
 
 
-Ezra 10:1–44
+Nehemiah 1:1–2:20
 
 ---- Devos ----
 -
