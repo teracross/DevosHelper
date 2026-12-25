@@ -1,22 +1,22 @@
-date: 12/24/2026
+date: 12/25/2026
 body:
-https://bible.alpha.org/en/classic/358/index.html - Faith Looks Up
+https://bible.alpha.org/en/classic/359/index.html - Why Christmas?
 -
 
 
-Psalm 147:1–11
+Psalm 147:12–20
 
 ---- Devos ----
 -
 
 
-Revelation 16:1–21
+Revelation 17:1–18
 
 ---- Devos ----
 -
 
 
-Nehemiah 1:1–2:20
+Nehemiah 3:1–4:23
 
 ---- Devos ----
 -
