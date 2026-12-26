@@ -1,22 +1,22 @@
-date: 12/25/2026
+date: 12/26/2026
 body:
-https://bible.alpha.org/en/classic/359/index.html - Why Christmas?
+https://bible.alpha.org/en/classic/360/index.html - How to Handle Money
 -
 
 
-Psalm 147:12–20
+Proverbs 31:10–20
 
 ---- Devos ----
 -
 
 
-Revelation 17:1–18
+Revelation 18:1–17
 
 ---- Devos ----
 -
 
 
-Nehemiah 3:1–4:23
+Nehemiah 5:1–7:3
 
 ---- Devos ----
 -
