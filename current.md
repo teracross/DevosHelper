@@ -1,22 +1,22 @@
-date: 12/26/2026
+date: 12/27/2026
 body:
-https://bible.alpha.org/en/classic/360/index.html - How to Handle Money
+https://bible.alpha.org/en/classic/361/index.html - Hallelujah
 -
 
 
-Proverbs 31:10–20
+Psalm 148:1–6
 
 ---- Devos ----
 -
 
 
-Revelation 18:1–17
+Revelation 18:17–19:10
 
 ---- Devos ----
 -
 
 
-Nehemiah 5:1–7:3
+Nehemiah 7:4–8:18
 
 ---- Devos ----
 -
