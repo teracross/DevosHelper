@@ -1,22 +1,22 @@
-date: 12/27/2026
+date: 12/28/2026
 body:
-https://bible.alpha.org/en/classic/361/index.html - Hallelujah
+https://bible.alpha.org/en/classic/362/index.html - Covenant of Love
 -
 
 
-Psalm 148:1–6
+Psalm 148:7–14
 
 ---- Devos ----
 -
 
 
-Revelation 18:17–19:10
+Revelation 19:11–21
 
 ---- Devos ----
 -
 
 
-Nehemiah 7:4–8:18
+Nehemiah 9:1–37
 
 ---- Devos ----
 -
