@@ -1,22 +1,22 @@
-date: 12/29/2026
+date: 12/30/2026
 body:
-https://bible.alpha.org/en/classic/363/index.html - Your Crown is Coming
+https://bible.alpha.org/en/classic/364/index.html - The Bride
 -
 
 
-Psalm 149:1–9
+Proverbs 31:21–31
 
 ---- Devos ----
 -
 
 
-Revelation 20:1–15
+Revelation 21:1–27
 
 ---- Devos ----
 -
 
 
-Nehemiah 9:38–11:21
+Nehemiah 11:22–12:47
 
 ---- Devos ----
 -
