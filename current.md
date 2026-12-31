@@ -1,22 +1,22 @@
-date: 12/30/2026
+date: 12/31/2026
 body:
-https://bible.alpha.org/en/classic/364/index.html - The Bride
+https://bible.alpha.org/en/classic/365/index.html - How to Begin and End
 -
 
 
-Proverbs 31:21–31
+Psalm 150:1–6
 
 ---- Devos ----
 -
 
 
-Revelation 21:1–27
+Revelation 22:1–21
 
 ---- Devos ----
 -
 
 
-Nehemiah 11:22–12:47
+Nehemiah 13:1–31
 
 ---- Devos ----
 -
