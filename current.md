@@ -1,22 +1,22 @@
-date: 12/31/2026
+date: 1/1/2027
 body:
-https://bible.alpha.org/en/classic/365/index.html - How to Begin and End
+https://bible.alpha.org/en/classic/1/index.html - Resolutions
 -
 
 
-Psalm 150:1–6
+Psalm 1:1–6
 
 ---- Devos ----
 -
 
 
-Revelation 22:1–21
+Matthew 1:1–25
 
 ---- Devos ----
 -
 
 
-Nehemiah 13:1–31
+Genesis 1:1–2:17
 
 ---- Devos ----
 -
